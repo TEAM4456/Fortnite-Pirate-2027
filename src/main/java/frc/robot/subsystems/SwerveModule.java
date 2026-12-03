@@ -87,16 +87,16 @@ public class SwerveModule {
 
         int arrayGettingNumber = 0;
 
-        if (turnMotorCANID == 2) {
+        if (turnMotorCANID == 9) {
             arrayGettingNumber = 0;
         }
-        else if (turnMotorCANID == 5) {
+        else if (turnMotorCANID == 10) {
             arrayGettingNumber = 1;
         }
-        else if (turnMotorCANID == 8) {
+        else if (turnMotorCANID == 11) {
             arrayGettingNumber = 2;
         }
-        else if (turnMotorCANID == 11) {
+        else if (turnMotorCANID == 12) {
             arrayGettingNumber = 3;
         }
 
