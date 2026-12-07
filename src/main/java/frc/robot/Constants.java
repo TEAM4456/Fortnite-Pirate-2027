@@ -50,8 +50,9 @@ public final class Constants {
   Adjusted Degrees: 0, 235.1952, 27.94896, 43.06644
 
     */
-  // Values from Pheonix tuner given in rotation [0 to 1] {0.910156, 0.484131, 0.289307, 0.331543}
-  public static final double turnOffsets[] = {327.65616, 174.28716, 104.15052, 119.35548};
+  // Values from Pheonix tuner given in ROTATIONS [0 to 1] {0.910156, 0.484131, 0.289307, 0.331543}
+  // 
+  public static final double turnOffsets[] = {319.42, 174.28716, 0, 0}; // CAN CODERS {9, 10, 11, 12} IN DEGREES
   // We just copied hard coded values from the JSON file "pidfproperties.json"
   public static final double pDriveMotor = 0.0020645;
   public static final double iDriveMotor = 0;
