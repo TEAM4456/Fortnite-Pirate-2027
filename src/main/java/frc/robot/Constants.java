@@ -56,7 +56,7 @@ public final class Constants {
   public static final int[] frontRightModuleIDs = {5, 6, 11};
   public static final int[] frontLeftModuleIDs = {7, 8, 12};
 
-  public static final double turnOffsets[] = {0, 0, 0, 0.9}; // CAN CODERS {9, 10, 11, 12} IN DEGREES
+  public static final double turnOffsets[] = {0, 0, 0, 0}; // CAN CODERS {9, 10, 11, 12} IN DEGREES
   // We just copied hard coded values from the JSON file "pidfproperties.json"
   public static final double pDriveMotor = 0.0020645;
   public static final double iDriveMotor = 0;
