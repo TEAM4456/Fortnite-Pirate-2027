@@ -52,10 +52,11 @@ public class SwerveDrive extends SubsystemBase
     public SwerveDrive() {
         swerveModules = new SwerveModule[4]; // Create swerve modules here.
 
-        swerveModules[0] = new SwerveModule(3, 4, 12, true, 0); // Front left
-        swerveModules[1] = new SwerveModule(1, 2, 11, true, 1); // Front right
-        swerveModules[2] = new SwerveModule(5, 6, 9, true, 2); // Back left
-        swerveModules[3] = new SwerveModule(7, 8, 10, true, 3); // Back right
+        // IDs for these modules are in constants
+        swerveModules[0] = new SwerveModule(Constants.backLeftModuleIDs[0], Constants.backLeftModuleIDs[1], Constants.backLeftModuleIDs[2], true, 2); // Back left
+        swerveModules[1] = new SwerveModule(Constants.backRightModuleIDs[0], Constants.backRightModuleIDs[1], Constants.backRightModuleIDs[2], true, 3); // Back right
+        swerveModules[2] = new SwerveModule(Constants.frontRightModuleIDs[0], Constants.frontRightModuleIDs[1], Constants.frontRightModuleIDs[2], true, 1); // Front right
+        swerveModules[3] = new SwerveModule(Constants.frontLeftModuleIDs[0], Constants.frontLeftModuleIDs[1], Constants.frontLeftModuleIDs[2], true, 0); // Front left
         
         // Create SwerveDriveKinematics object
         // 10.5in from center of robot to center of wheel.

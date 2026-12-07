@@ -49,10 +49,14 @@ public final class Constants {
   Degrees: 77.34384, 312.53904, 105.2928, 120.41028
   Adjusted Degrees: 0, 235.1952, 27.94896, 43.06644
 
-    */
-  // Values from Pheonix tuner given in ROTATIONS [0 to 1] {0.910156, 0.484131, 0.289307, 0.331543}
-  // 
-  public static final double turnOffsets[] = {0, 0, 0, 0}; // CAN CODERS {9, 10, 11, 12} IN DEGREES
+  */
+
+  public static final int[] backLeftModuleIDs = {1, 2, 9};
+  public static final int[] backRightModuleIDs = {3, 4, 10};
+  public static final int[] frontRightModuleIDs = {5, 6, 11};
+  public static final int[] frontLeftModuleIDs = {7, 8, 12};
+
+  public static final double turnOffsets[] = {0, 0, 0, 0.9}; // CAN CODERS {9, 10, 11, 12} IN DEGREES
   // We just copied hard coded values from the JSON file "pidfproperties.json"
   public static final double pDriveMotor = 0.0020645;
   public static final double iDriveMotor = 0;
